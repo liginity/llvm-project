@@ -89,7 +89,7 @@ pointer.
   % clang++ -fsanitize=undefined -fsanitize-trap=all a.cc
 
 All checks in the "undefined" group are put into trap mode. Since no check
-needs run-time support, the UBSan run-time library it not linked. Note that
+needs run-time support, the UBSan run-time library is not linked. Note that
 some other sanitizers also support trap mode and ``-fsanitize-trap=all``
 enables trap mode for them.
 
